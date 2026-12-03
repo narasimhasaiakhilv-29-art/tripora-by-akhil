@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Plan your next adventure with Tripora AI Travel Planner." />
+  <title>Tripora — AI Travel Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span>✦</span> Your next adventure starts here <span class="announcement-pill">AI-powered trip planning</span></div>
+  <header class="navbar">
+    <a class="brand" href="#"><span class="brand-icon">✈</span> tripora<span class="brand-dot">.</span></a>
+    <nav><a href="#destinations">Destinations</a><a href="#how">How it works</a><a href="#planner">AI Planner</a></nav>
+    <a class="nav-cta" href="#planner">Plan my trip <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg-shape shape-one"></div><div class="hero-bg-shape shape-two"></div>
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="sparkle">✦</span> TRAVEL SMARTER. DREAM BIGGER.</div>
+        <h1>The world is big.<br><span>Let's explore</span> it.</h1>
+        <p class="hero-description">Your personal AI travel buddy turns those “someday” destinations into an unforgettable plan — made just for you.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#planner">Create my trip <span>→</span></a><a class="text-link" href="#destinations"><span class="play-icon">▶</span> Get inspired</a></div>
+        <div class="hero-proof"><div class="avatar-stack"><i>😊</i><i>😎</i><i>🧑🏽</i><i>👩🏻</i></div><div><strong>Your next story awaits</strong><small>One trip at a time ✨</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=85" alt="Beautiful mountain travel landscape"><div class="photo-gradient"></div><div class="photo-label"><span>✦ YOUR NEXT ESCAPE</span><strong>Find your somewhere.</strong></div></div>
+        <div class="floating-card card-top"><span class="float-icon pink">✦</span><div><strong>Made for you</strong><small>Personalized journeys</small></div></div>
+        <div class="floating-card card-bottom"><span class="float-icon yellow">⌁</span><div><strong>Less planning, more living</strong><small>Your adventure, simplified</small></div></div>
+        <div class="sticker">GO<br>EXPLORE<br>✈</div>
+      </div>
+    </section>
+
+    <section class="stats-strip"><div><strong>01</strong><span>Pick a destination</span></div><div><strong>02</strong><span>Tell us your vibe</span></div><div><strong>03</strong><span>Get your adventure</span></div><div class="stats-note">Big dreams. Simple plans. <b>♡</b></div></section>
+
+    <section class="section destinations-section" id="destinations">
+      <div class="section-heading"><div><div class="eyebrow">A LITTLE INSPIRATION</div><h2>Where to <span>next?</span></h2></div><p>From slow mornings by the sea to mountain air and city lights — find a place that feels like you.</p></div>
+      <div class="destination-grid">
+        <button class="destination-card destination-large" data-destination="Goa"><img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=80" alt="Goa beach"><span class="destination-overlay"></span><span class="destination-tag">BEACH DAYS</span><span class="destination-info"><strong>Goa</strong><small>Sun, sand & slow days</small></span><span class="destination-arrow">↗</span></button>
+        <button class="destination-card" data-destination="Manali"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=700&q=80" alt="Manali mountains"><span class="destination-overlay"></span><span class="destination-tag">MOUNTAIN AIR</span><span class="destination-info"><strong>Manali</strong><small>Find your altitude</small></span><span class="destination-arrow">↗</span></button>
+        <button class="destination-card" data-destination="Jaipur"><img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=700&q=80" alt="Jaipur palace"><span class="destination-overlay"></span><span class="destination-tag">CULTURE TRIP</span><span class="destination-info"><strong>Jaipur</strong><small>Colour outside the lines</small></span><span class="destination-arrow">↗</span></button>
+        <button class="destination-card" data-destination="Kerala"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=700&q=80" alt="Kerala backwaters"><span class="destination-overlay"></span><span class="destination-tag">SLOW TRAVEL</span><span class="destination-info"><strong>Kerala</strong><small>Take the scenic route</small></span><span class="destination-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="planner-section" id="planner">
+      <div class="planner-intro"><div class="eyebrow light-eyebrow">YOUR ADVENTURE, YOUR RULES</div><h2>Let's make some<br><span>travel magic.</span> ✨</h2><p>Give us a few details. Our AI travel planner will put together a trip that matches your mood, time and budget.</p><div class="planner-perks"><span>✦ Personalized itinerary</span><span>✦ Budget breakdown</span><span>✦ Local experiences</span></div><div class="doodle">✈ <span>the world is yours</span></div></div>
+      <div class="planner-card">
+        <div class="form-top"><div><span class="form-step">LET'S PLAN</span><h3>Build your getaway</h3></div><span class="form-emoji">🧳</span></div>
+        <form id="plannerForm">
+          <label for="destination">Where do you want to go?</label>
+          <div class="input-wrap"><span>📍</span><input id="destination" name="destination" placeholder="e.g. Goa, Jaipur, Manali..." required /></div>
+          <div class="form-row">
+            <div><label for="days">How many days?</label><div class="input-wrap"><span>🗓️</span><select id="days"><option value="2">2 days</option><option value="3" selected>3 days</option><option value="4">4 days</option><option value="5">5 days</option><option value="6">6 days</option><option value="7">7 days</option><option value="8">8 days</option><option value="9">9 days</option><option value="10">10 days</option></select></div></div>
+            <div><label for="travelers">Travelers</label><div class="input-wrap"><span>👥</span><select id="travelers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div></div>
+          </div>
+          <label for="budget">Total budget (INR)</label><div class="input-wrap"><span>₹</span><input id="budget" type="number" min="500" value="15000" required /></div>
+          <label>What's your travel vibe?</label>
+          <div class="interest-options">
+            <label class="interest"><input type="checkbox" value="Adventure" checked><span>🏄 Adventure</span></label>
+            <label class="interest"><input type="checkbox" value="Food"><span>🍜 Food</span></label>
+            <label class="interest"><input type="checkbox" value="Nature" checked><span>🌿 Nature</span></label>
+            <label class="interest"><input type="checkbox" value="Culture"><span>🏛️ Culture</span></label>
+            <label class="interest"><input type="checkbox" value="Relaxation"><span>🏖️ Relax</span></label>
+            <label class="interest"><input type="checkbox" value="Shopping"><span>🛍️ Shopping</span></label>
+          </div>
+          <button class="button button-primary generate-button" type="submit"><span>✦</span> Generate my itinerary <span>→</span></button>
+          <p class="form-footnote">Made with curiosity and a little AI magic ✨</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="results-section hidden" id="results">
+      <div class="results-heading"><div><div class="eyebrow">YOUR PERSONALIZED PLAN</div><h2>Your trip to <span id="resultDestination">somewhere</span> ✈</h2><p id="resultSummary"></p></div><button class="button button-outline" id="printPlan">↓ Save / Print plan</button></div>
+      <div class="result-meta" id="resultMeta"></div>
+      <div class="results-layout"><div class="itinerary-column"><h3>🗓️ Your day-by-day adventure</h3><div id="itineraryList"></div></div><aside class="budget-column"><div class="budget-card"><h3>💸 Budget snapshot</h3><strong class="budget-total" id="budgetTotal"></strong><p>Estimated total trip budget</p><div id="budgetBreakdown"></div></div><div class="tips-card"><h3>💡 Smart travel tips</h3><ul id="tipsList"></ul></div><button class="button button-primary full-button" id="newPlan">Plan another trip ↗</button></aside></div>
+    </section>
+
+    <section class="how-section" id="how"><div class="eyebrow">NO STRESS, JUST YES</div><h2>Three steps to <span>take off.</span></h2><div class="steps-grid"><article><div class="step-icon peach">🧭</div><span>01 / DREAM</span><h3>Pick your place</h3><p>Choose a destination or discover somewhere new that sparks your curiosity.</p></article><article><div class="step-icon lavender">🎨</div><span>02 / PERSONALIZE</span><h3>Set your vibe</h3><p>Tell us your budget, travel dates, group size and the things you love doing.</p></article><article><div class="step-icon mint">🚀</div><span>03 / EXPLORE</span><h3>Get your plan</h3><p>Get a day-by-day itinerary with ideas, budget estimates and handy tips.</p></article></div></section>
+
+    <section class="bottom-banner"><div><span>YOUR PASSPORT TO POSSIBILITY</span><h2>Somewhere amazing<br>is calling.</h2></div><a href="#planner" class="button button-dark">Answer the call ↗</a><div class="banner-sun">☀</div></section>
+  </main>
+  <footer><a class="brand" href="#"><span class="brand-icon">✈</span> tripora<span class="brand-dot">.</span></a><p>Made for the curious. Built for the journey.</p><span>© 2026 Tripora AI Travel Planner · Capstone Project</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
